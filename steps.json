@@ -72,11 +72,11 @@
     },
     {
       "date": "2026-11-28",
-      "Robert": 3778,
+      "Robert": 5171,
       "Rachel": null,
       "goal": 7070,
       "miles": {
-        "Robert": 1.7,
+        "Robert": 2.33,
         "Rachel": null
       }
     }
@@ -91,5 +91,5 @@
   },
   "source": "Garmin Connect + Oura API (no AI, no spreadsheet)",
   "today": "2026-11-28",
-  "updatedAt": "2026-11-29T03:43:40.155Z"
+  "updatedAt": "2026-11-29T03:44:12.360Z"
 }
