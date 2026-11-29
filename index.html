@@ -430,13 +430,13 @@ async function loadCalendar(){
  }catch(e){box.replaceChildren();const note=document.createElement('div');note.className='muted';note.textContent=e.message;box.append(note);}
 }
 
+// Pantry reads pantry.json directly — no serverless function, to stay
+// under Vercel Hobby's 12-function limit (13 functions broke the deploy).
 async function loadPantry(){
  const box=document.querySelector('#pantry');if(!box)return;
  box.textContent='Loading pantry…';
  try{
-  let data=null;
-  try{const r=await fetch('/api/pantry',{credentials:'same-origin',cache:'no-store'});if(r.ok)data=await r.json();}catch(e){}
-  if(!data){const r=await fetch('/pantry.json',{cache:'no-store'});if(!r.ok)throw Error('Pantry data unavailable');data=await r.json();}
+  const r=await fetch('/pantry.json',{cache:'no-store'});if(!r.ok)throw Error('Pantry data unavailable');const data=await r.json();
   const items=data.items||[];
   box.replaceChildren();
   if(!items.length){const note=document.createElement('div');note.className='muted';note.textContent='All stocked — nothing low';box.append(note);return;}
