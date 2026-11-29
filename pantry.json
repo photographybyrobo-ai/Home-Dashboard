@@ -1,0 +1,266 @@
+{
+  "items": [
+    {
+      "name": "black beans",
+      "quantity": "2 big bags",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "rotini pasta",
+      "quantity": "2 boxes",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "Juicy Juice boxes",
+      "quantity": "2 (8-packs)",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "corn starch",
+      "quantity": "1 container",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "granola bars",
+      "quantity": "2 boxes",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "rice vinegar",
+      "quantity": "2 bottles",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "instant mashed potatoes",
+      "quantity": "2 value-sized boxes",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "cream of mushroom soup",
+      "quantity": "2 cans",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "avocado oil",
+      "quantity": "1 bottle",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "dry milk",
+      "quantity": "1 big bag",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "millet flour",
+      "quantity": "1 bag",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "sorghum flour",
+      "quantity": "1 bag",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "xanthan gum",
+      "quantity": "1 bag",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "baking soda",
+      "quantity": "1 giant bag",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "Ichiban ramen",
+      "quantity": "1 five-pack",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "Pamela's all-purpose gluten-free flour mix",
+      "quantity": "2 big bags",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "entertainment crackers",
+      "quantity": "1 bag",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "mayonnaise",
+      "quantity": "1 jar",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "sesame seed oil",
+      "quantity": "2 bottles",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "vegetable-based bouillon",
+      "quantity": "2 jars",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "chili garlic sauce",
+      "quantity": "1 jar",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "tomato sauce",
+      "quantity": "2 cans",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "diced tomatoes",
+      "quantity": "2 cans (28 oz)",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "tomato paste",
+      "quantity": "2 cans",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "women's vitamins",
+      "quantity": "1 container",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "men's vitamins",
+      "quantity": "1 container",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "traditional gluten-free breadcrumbs",
+      "quantity": "2 containers",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "coconut milk",
+      "quantity": "1 can",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "vanilla",
+      "quantity": "2 bottles",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "baked beans (Bush's)",
+      "quantity": "2 cans",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "onion soup mix",
+      "quantity": "2 boxes",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "cranberry jam",
+      "quantity": "1 jar",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "strawberry jam",
+      "quantity": "1 jar",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "figs",
+      "quantity": "2 bags",
+      "count": 2,
+      "alertAt": 2,
+      "status": "LOW"
+    },
+    {
+      "name": "Windex",
+      "quantity": "1 giant bottle",
+      "count": 1,
+      "alertAt": 2,
+      "status": "LOW"
+    }
+  ],
+  "totalItems": 80,
+  "lowCount": 35,
+  "outCount": 0,
+  "unknownQuantity": [
+    "Gatorade",
+    "spaghetti",
+    "gluten noodles",
+    "French onion dip",
+    "sugar",
+    "pasta sauce",
+    "drink mix",
+    "cocoa powder",
+    "cookies",
+    "dry beans"
+  ],
+  "updatedAt": "2026-11-29T01:12:56.891173Z",
+  "source": "Pantry - Household Hub sheet: low = first number in Quantity at or below Alert At; blank Quantity skipped as unknown; low/out items only, never the full list; no AI"
+}
