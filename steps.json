@@ -62,27 +62,27 @@
     },
     {
       "date": "2026-11-27",
-      "Robert": 3948,
+      "Robert": 4192,
       "Rachel": 5927,
       "goal": 7790,
       "miles": {
-        "Robert": 1.78,
+        "Robert": 1.89,
         "Rachel": 2.4
       }
     },
     {
       "date": "2026-11-28",
-      "Robert": null,
+      "Robert": 3778,
       "Rachel": null,
-      "goal": 7790,
+      "goal": 7070,
       "miles": {
-        "Robert": null,
+        "Robert": 1.7,
         "Rachel": null
       }
     }
   ],
   "goals": {
-    "Robert": 7790,
+    "Robert": 7070,
     "Rachel": 10671
   },
   "milesPerStepFt": {
@@ -91,5 +91,5 @@
   },
   "source": "Garmin Connect + Oura API (no AI, no spreadsheet)",
   "today": "2026-11-28",
-  "updatedAt": "2026-11-28T08:50:59.527Z"
+  "updatedAt": "2026-11-29T03:43:40.155Z"
 }
