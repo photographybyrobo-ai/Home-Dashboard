@@ -1,5 +1,5 @@
 {
-  "nextPickup": "Mon, Nov 30, 2026",
+  "nextPickup": "Mon, Dec 21, 2026",
   "items": [
     "Trash",
     "Compost",
@@ -10,7 +10,7 @@
   "recycling": true,
   "recyclingPickup": true,
   "summary": "Trash + Compost + Recycling",
-  "subject": "Collection day is tomorrow | Thanksgiving Holiday Service changes",
-  "updatedAt": "2026-11-30T00:09:02.252Z",
+  "subject": "Collection day is tomorrow | Christmas and New Years Holiday",
+  "updatedAt": "2026-12-21T00:09:02.143Z",
   "address": "4354 N Columbine St, Denver"
 }
