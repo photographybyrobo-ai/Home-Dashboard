@@ -1,16 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-23",
-      "Robert": 4744,
-      "Rachel": 20679,
-      "goal": 4440,
-      "miles": {
-        "Robert": 2.13,
-        "Rachel": 8.36
-      }
-    },
-    {
       "date": "2026-12-24",
       "Robert": 3733,
       "Rachel": 6912,
@@ -62,19 +52,29 @@
     },
     {
       "date": "2026-12-29",
-      "Robert": 2083,
+      "Robert": 3276,
       "Rachel": 16209,
       "goal": 4680,
       "miles": {
-        "Robert": 0.94,
+        "Robert": 1.47,
         "Rachel": 6.55
       }
     },
     {
       "date": "2026-12-30",
+      "Robert": 5528,
+      "Rachel": 15753,
+      "goal": 4400,
+      "miles": {
+        "Robert": 2.49,
+        "Rachel": 6.37
+      }
+    },
+    {
+      "date": "2026-12-31",
       "Robert": null,
       "Rachel": null,
-      "goal": 4680,
+      "goal": 4400,
       "miles": {
         "Robert": null,
         "Rachel": null
@@ -82,14 +82,14 @@
     }
   ],
   "goals": {
-    "Robert": 4680,
-    "Rachel": 9484
+    "Robert": 4400,
+    "Rachel": 8780
   },
   "milesPerStepFt": {
     "Robert": 2.375,
     "Rachel": 2.134
   },
   "source": "Garmin Connect + Oura API (no AI, no spreadsheet)",
-  "today": "2026-12-30",
-  "updatedAt": "2026-12-30T08:50:58.862Z"
+  "today": "2026-12-31",
+  "updatedAt": "2026-12-31T08:50:59.269Z"
 }
